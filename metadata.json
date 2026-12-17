@@ -1,0 +1,8 @@
+{
+  "name": "Remix European Electronic Roulette",
+  "description": "Authentic European Electronic Roulette casino game with single-zero wheel, inside/outside bets, French call bets racetrack, realistic physics, audio, and statistics billboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

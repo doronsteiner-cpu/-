@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@keyframes flashBlackOnYellow {
+  0%, 100% {
+    background-color: #fde047; /* yellow-300 */
+    color: #000000;
+    border-color: #facc15;
+    box-shadow: 0 0 18px rgba(250, 204, 21, 0.75);
+    transform: scale(1);
+  }
+  50% {
+    background-color: #eab308; /* yellow-500 */
+    color: #000000;
+    border-color: #fef08a;
+    box-shadow: 0 0 30px rgba(254, 240, 138, 0.95);
+    transform: scale(1.04);
+  }
+}
+
+@keyframes flashRedOnWhite {
+  0%, 100% {
+    background-color: #ffffff;
+    color: #dc2626; /* red-600 */
+    border-color: #fecaca;
+    box-shadow: 0 0 18px rgba(255, 255, 255, 0.75);
+    transform: scale(1);
+  }
+  50% {
+    background-color: #fff1f2; /* rose-50 white tint */
+    color: #b91c1c; /* red-700 */
+    border-color: #ef4444;
+    box-shadow: 0 0 30px rgba(254, 202, 202, 0.95);
+    transform: scale(1.04);
+  }
+}
+
+@keyframes flashGreenZero {
+  0%, 100% {
+    background-color: #10b981; /* emerald-500 */
+    color: #ffffff;
+    border-color: #6ee7b7;
+    box-shadow: 0 0 18px rgba(16, 185, 129, 0.75);
+    transform: scale(1);
+  }
+  50% {
+    background-color: #059669; /* emerald-600 */
+    color: #ffffff;
+    border-color: #a7f3d0;
+    box-shadow: 0 0 30px rgba(52, 211, 153, 0.95);
+    transform: scale(1.04);
+  }
+}
+
+.animate-flash-black-on-yellow {
+  animation: flashBlackOnYellow 0.85s ease-in-out infinite;
+}
+
+.animate-flash-red-on-white {
+  animation: flashRedOnWhite 0.85s ease-in-out infinite;
+}
+
+.animate-flash-green-zero {
+  animation: flashGreenZero 0.85s ease-in-out infinite;
+}
+
